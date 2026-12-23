@@ -12,6 +12,7 @@ A curated list of papers, code, and benchmarks for **salient object detection fr
 | :--- | :--- | :--- | :--- |
 | AAAI 2027 | ATR | [Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection](https://arxiv.org/abs/2612.28143) | [Code](https://github.com/Angknpng/ATR) |
 | CVPR 2026 | UMFNet | [Uncertainty-Aware Modality Fusion for Unaligned RGB-T Salient Object Detection](https://arxiv.org/abs/2612.00898) | [Code](https://github.com/zitalk/UMFNet) |
+| IJCAI 2026 | G-SalAlignMamba | [G-SalAlignMamba: Geometry-Aware Vision Mamba for Dual-Modal Salient Object Detection](https://ijcai.org/proceedings/2026/123) | — |
 | AAAI 2026 | TPS-SCL | [Breaking Alignment Barriers: TPS-Driven Semantic Correlation Learning for Alignment-Free RGB-T Salient Object Detection](https://doi.org/10.1609/aaai.v40i6.42492) | [Code](https://github.com/LiHao-XUPT/TPS-SCL) |
 | IEEE TMM 2026 | SpecDiff | [SpecDiff: Reliability-Aware Spectral Priors with One-Step Diffusion for Alignment-free RGB-T Salient Object Detection](https://doi.org/10.1109/TMM.2026.3764045) | — |
 | Neurocomputing 2026 | SFC-Net | [SFC-net: A Spatial Frequency-Inspired Feature Collaborative Alignment and Fusion Network for Weakly Aligned RGB-T Salient Object Detection](https://doi.org/10.1016/j.neucom.2026.134441) | [Code](https://github.com/jubo-neu/SFC-Net) |
