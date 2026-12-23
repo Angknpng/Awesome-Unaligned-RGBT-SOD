@@ -10,7 +10,7 @@ A curated list of papers, code, and benchmarks for **salient object detection fr
 
 | Venue | Method | Paper | Code |
 | :--- | :--- | :--- | :--- |
-| AAAI 2027 | ATR | [Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection](https://arxiv.org/abs/2612.28143) | — |
+| AAAI 2027 | ATR | [Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection](https://arxiv.org/abs/2612.28143) | [Code](https://github.com/Angknpng/ATR) |
 | CVPR 2026 | UMFNet | [Uncertainty-Aware Modality Fusion for Unaligned RGB-T Salient Object Detection](https://arxiv.org/abs/2612.00898) | [Code](https://github.com/zitalk/UMFNet) |
 | AAAI 2026 | TPS-SCL | [Breaking Alignment Barriers: TPS-Driven Semantic Correlation Learning for Alignment-Free RGB-T Salient Object Detection](https://doi.org/10.1609/aaai.v40i6.42492) | [Code](https://github.com/LiHao-XUPT/TPS-SCL) |
 | IEEE TMM 2026 | SpecDiff | [SpecDiff: Reliability-Aware Spectral Priors with One-Step Diffusion for Alignment-free RGB-T Salient Object Detection](https://doi.org/10.1109/TMM.2026.3764045) | — |
@@ -24,8 +24,8 @@ A curated list of papers, code, and benchmarks for **salient object detection fr
 | Venue | Method | Paper | Code |
 | :--- | :--- | :--- | :--- |
 | IEEE TGRS 2025 | AlignSal | [Efficient Fourier Filtering Network With Contrastive Learning for AAV-Based Unaligned Bimodal Salient Object Detection](https://doi.org/10.1109/TGRS.2025.3562562) | [Code](https://github.com/JoshuaLPF/AlignSal) |
-| IEEE TIM 2025 | TCINet | [Three-Decoder Cross-Modal Interaction Network for Unregistered RGB-T Salient Object Detection](https://ieeexplore.ieee.org/document/10947101/) | — |
-| IEEE TGRS 2023 | MROS | [Modality Registration and Object Search Framework for UAV-Based Unregistered RGB-T Image Salient Object Detection](https://doi.org/10.1109/TGRS.2023.3332179) | — |
+| IEEE TIM 2025 | TCINet | [Three-Decoder Cross-Modal Interaction Network for Unregistered RGB-T Salient Object Detection](https://ieeexplore.ieee.org/document/10947101/) | [Code](https://github.com/zqiuqiu235/TCINet) |
+| IEEE TGRS 2023 | MROS | [Modality Registration and Object Search Framework for UAV-Based Unregistered RGB-T Image Salient Object Detection](https://doi.org/10.1109/TGRS.2023.3332179) | [Code](https://github.com/VDT-2048/UAV-RGB-T-2400) |
 
 ## Preprints
 
