@@ -33,7 +33,7 @@ A curated list of papers, code, and benchmarks for **salient object detection fr
 | Date | Method | Paper | Code |
 | :--- | :--- | :--- | :--- |
 | Sep 2026 | S2A | [S2A: Semantic-to-Spatial Alignment for Alignment-Free RGB-T Salient Object Detection](https://arxiv.org/abs/2609.27413) | — |
-| Sep 2026 | UCMIT | [Rethinking Unaligned RGB-T Dense Prediction as Cross-Modal Information Transport](https://openreview.net/forum?id=OHqdlezqWF) *(ICLR 2027 submission, withdrawn)* | — |
+| Sep 2026 | UCMIT | [Rethinking Unaligned RGB-T Dense Prediction as Cross-Modal Information Transport](https://openreview.net/forum?id=OHqdlezqWF) | — |
 
 ## Benchmarks
 
