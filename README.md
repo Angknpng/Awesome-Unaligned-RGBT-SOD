@@ -4,7 +4,8 @@ A curated list of papers, code, and benchmarks for **salient object detection fr
 
 [General methods](#general-methods) · [UAV / AAV](#uav--aav) · [Preprints](#preprints) · [Benchmarks](#benchmarks) · [Track new papers](#track-new-papers)
 
-> **Scope** Alignment-free describes the input requirement. Methods that estimate alignment internally are included. Aerial papers must address misregistration and predict saliency masks. Bounding-box detection and tracking are outside the scope.
+<!-- Replace the entry below with the latest collection update. Keep only one entry. -->
+> 📢 **Latest update** · 2026-12-23 Initial release with 14 papers (including 2 preprints) and 6 benchmark datasets.
 
 ## General methods
 
